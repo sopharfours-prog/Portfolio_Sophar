@@ -1,0 +1,12 @@
+body{opacity:0;transition:opacity .6s var(--ease)}
+body.ready{opacity:1}
+body.leaving{opacity:0;transition-duration:.28s}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+*,*::before,*::after{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+.reveal{opacity:1;transform:none}
+body{opacity:1}
+.tech li .bar i{transform:scaleX(var(--v))}
+.ring .val{stroke-dashoffset:calc(276.46 * (1 - var(--v)))}
+}

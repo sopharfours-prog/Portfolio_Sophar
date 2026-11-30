@@ -1,0 +1,26 @@
+{
+  "id": "./index.html",
+  "name": "Sophar — Designer, Video Creator & Web Developer",
+  "short_name": "Sophar",
+  "description": "Sophar Larvanthong — Designer, video creator and web developer creating modern visual and digital experiences.",
+  "lang": "lo",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFF9F2",
+  "theme_color": "#1d1d1f",
+  "icons": [
+    {
+      "src": "assets/logo/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/logo/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
