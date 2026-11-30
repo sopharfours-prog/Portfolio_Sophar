@@ -1,4 +1,4 @@
-const CACHE_NAME = "sophar-shell-v57";
+const CACHE_NAME = "sophar-shell-v58";
 const APP_FILES = [
     "./",
     "./index.html",
@@ -37,6 +37,7 @@ const APP_FILES = [
     "./assets/icons/openai.svg",
     "./assets/icons/claude.svg",
     "./assets/images/profile/profile.png",
+    "./assets/images/profile/about.png",
     "./assets/images/profile/education.png",
     "./assets/images/projects/project-01.jpg",
     "./assets/images/projects/project-02.svg",

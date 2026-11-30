@@ -1,5 +1,6 @@
 const PROFILE = {
-    photo: "assets/images/profile/profile.png",
+    heroPhoto: "assets/images/profile/profile.png",
+    aboutPhoto: "assets/images/profile/about.png",
     eduPhoto: "assets/images/profile/education.png"
 };
 

@@ -25,7 +25,7 @@ const About = {
     },
     homeHero() {
         const t = k => Lang.t(k);
-        const photo = SafeHTML.asset(PROFILE.photo);
+        const photo = SafeHTML.asset(PROFILE.heroPhoto);
         if (!photo) console.warn("Profile photo must be a same-origin URL.");
         const photoHtml = photo
             ? '<img src="' + SafeHTML.escape(photo) + '" width="768" height="960" fetchpriority="high" alt="' + SafeHTML.escape(SITE_CONFIG.name) + '">'
@@ -41,7 +41,7 @@ const About = {
         const t = k => Lang.t(k);
         const titleTag = Main.page() === "home" ? "h2" : "h1";
         const roleTag = Main.page() === "home" ? "h3" : "h2";
-        const photo = SafeHTML.asset(PROFILE.photo);
+        const photo = SafeHTML.asset(PROFILE.aboutPhoto);
         if (!photo) console.warn("Profile photo must be a same-origin URL.");
         const photoHtml = photo
             ? '<img src="' + SafeHTML.escape(photo) + '" width="768" height="960" alt="' + SafeHTML.escape(SITE_CONFIG.name) + '">'

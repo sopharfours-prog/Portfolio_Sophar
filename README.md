@@ -24,7 +24,7 @@
 
 ເປີດ `data/profile.js`
 
-- `PROFILE` ກຳນົດ path ຂອງຮູບໂປຣໄຟລ໌ ແລະຮູບສ່ວນການສຶກສາ (ໃສ່ຮູບໄວ້ໃນ `assets/images/profile/`)
+- `PROFILE` ກຳນົດ path ຮູບແຍກສຳລັບ Hero (`profile.png`), About (`about.png`) ແລະການສຶກສາ (`education.png`) (ໃສ່ຮູບໄວ້ໃນ `assets/images/profile/`)
 - `SERVICES` ຂໍ້ມູນບໍລິການພາສາລາວ ແລະອັງກິດ ທີ່ສະແດງໃນໜ້າຫຼັກ
 - `EXPERIENCE` ຂໍ້ມູນປະສົບການເຮັດວຽກ (`logo` ໃຊ້ກຳນົດ path ຂອງໂລໂກ້; ຖ້າປະໄວ້ຫວ່າງ ຈະສະແດງຕົວອັກສອນຫຍໍ້ຈາກ `initials`)
 - `EDUCATION` ຂໍ້ມູນປະຫວັດການສຶກສາ
