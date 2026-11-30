@@ -1,5 +1,7 @@
 # Portfolio_Sophar
 
+[![Live Web Preview](https://img.shields.io/badge/Live%20Preview-Open%20Website-2ea44f?style=for-the-badge)](https://sopharfours-prog.github.io/Portfolio_Sophar/)
+
 ເວັບໄຊ portfolio ແບບ static, ບໍ່ມີຖານຂໍ້ມູນ ຫຼື backend. ເປີດໂຟນເດີໃນ VS Code ແລະເປີດໃຊ້ຜ່ານ Live Server (ຄລິກຂວາໃສ່ `index.html` → Open with Live Server).
 
 ## ເພີ່ມຜົນງານ
