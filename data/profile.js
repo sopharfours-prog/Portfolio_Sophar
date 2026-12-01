@@ -109,7 +109,7 @@ const EDUCATION = [
         initials: "SC",
         logo: "",
         title: { lao: "ໂຮງຮຽນມັດທະຍົມສົມບູນ - ມສ ເສດຖາທິລາດ", en: "Upper Secondary School - Setthathirath Secondary School" },
-        place: { lao: "ອັດຕະປື-ລາວ", en: "Attapeu, Lao PDR" },
+        place: { lao: "ອັດຕະປື - ລາວ", en: "Attapeu, Lao PDR" },
         years: "2016 - 2020",
         desc: { lao: "ຫຼັກສູດສາມັນ.", en: "General education curriculum." }
     }

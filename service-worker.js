@@ -1,4 +1,4 @@
-const CACHE_NAME = "sophar-shell-v58";
+const CACHE_NAME = "sophar-shell-v59";
 const APP_FILES = [
     "./",
     "./index.html",
@@ -40,12 +40,11 @@ const APP_FILES = [
     "./assets/images/profile/about.png",
     "./assets/images/profile/education.png",
     "./assets/images/projects/project-01.jpg",
-    "./assets/images/projects/project-02.svg",
+    "./assets/images/projects/project-02.jpg",
     "./assets/images/projects/project-03.jpg",
-    "./assets/images/projects/project-04.svg",
     "./assets/images/projects/project-04.jpg",
-    "./assets/images/projects/project-05.svg",
-    "./assets/images/projects/project-06.svg"
+    "./assets/images/projects/project-05.jpg",
+    "./assets/images/projects/project-06.jpg"
 ];
 
 self.addEventListener("install", event => {

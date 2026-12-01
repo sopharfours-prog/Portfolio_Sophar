@@ -22,7 +22,7 @@
 .hero-title{font-size:clamp(42px,9vw,64px)}
 .hero-lead{max-width:600px;margin:18px 0 22px}
 .hero-visual{min-height:0;margin:6px auto 0;width:min(100%,480px)}
-.hero-visual img{height:auto;max-height:540px;object-fit:contain;border-radius:42% 42% 8px 8px}
+.hero-visual img{height:auto;max-height:540px;object-fit:contain}
 .hero-glow{right:0;bottom:2%}
 .about-grid{grid-template-columns:1fr;gap:36px}
 .photo{max-width:300px;margin:0 auto}

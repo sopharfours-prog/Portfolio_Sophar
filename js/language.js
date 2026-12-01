@@ -1,7 +1,7 @@
 const translations = {
     lao: {
         home: "ໜ້າຫຼັກ", about: "ກ່ຽວກັບ", work: "ຜົນງານ", services: "ບໍລິການ", skills: "ທັກສະ", education: "ການສຶກສາ", experience: "ປະສົບການ", contact: "ຕິດຕໍ່",
-        aboutT1: "ສະບາຍດີ", aboutT2: "ຂ້ອຍຊື່ SOPHAR LAARVANTHONGG",
+        aboutT1: "ສະບາຍດີ", aboutT2: "ຂ້ອຍຊື່ SOPHAR LARVANTHONG",
         aboutRole: "ນັກອອກແບບ · ວິດີໂອ · ນັກພັດທະນາເວັບ",
         aboutP: "ຂ້ອຍສ້າງງານອອກແບບ, ວິດີໂອ ແລະ ເວັບໄຊທີ່ທັນສະໄໝ ເພື່ອຍົກລະດັບແບຣນຂອງທ່ານ. ທຸກໂຄງການເລີ່ມຈາກການເຂົ້າໃຈເປົ້າໝາຍ ແລະ ຈົບດ້ວຍຜົນງານທີ່ສະອາດ, ໃຊ້ງານໄດ້ຈິງ ແລະ ມີເອກະລັກ.",
         heroTagDesign: "ອອກແບບສາຍຕາ", heroTagVideo: "ວິດີໂອ & ເວັບ",

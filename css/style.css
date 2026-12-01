@@ -102,7 +102,7 @@ html[lang=lo] .lang-symbol .flag-uk,html[lang=en] .lang-symbol .flag-lao{display
 .hero-arrow{color:#8acb55;font:700 1.15rem/1 "Futura 100 LAO",sans-serif}
 .hero-visual{position:relative;align-self:stretch;display:flex;align-items:flex-end;justify-content:center;min-height:440px;margin:0}
 .hero-glow{position:absolute;right:4%;bottom:8%;width:min(90%,540px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(0,151,178,.18),rgba(99,179,214,.12) 55%,transparent 72%)}
-.hero-visual img{position:relative;width:min(100%,570px);height:min(78svh,700px);object-fit:cover;object-position:center 22%;border-radius:46% 46% 8px 8px;box-shadow:0 28px 80px rgba(46,83,108,.14);mix-blend-mode:multiply;filter:brightness(1.04) contrast(1.05);mask-image:linear-gradient(to bottom,#000 82%,transparent 100%)}
+.hero-visual img{position:relative;width:min(100%,570px);height:min(78svh,700px);object-fit:cover;object-position:center 22%;border-radius:0 0 24px 0;mix-blend-mode:multiply;filter:brightness(1.04) contrast(1.05);-webkit-mask-image:linear-gradient(to bottom,#000 86%,transparent 100%);mask-image:linear-gradient(to bottom,#000 86%,transparent 100%)}
 .role{font-size:clamp(18px,1.9vw,24px);font-weight:700;color:var(--ink);margin:8px 0 22px}
 .about-txt p{font-size:clamp(15px,1.45vw,19px);line-height:2;max-width:760px;margin-bottom:34px}
 .stack{display:flex;flex-direction:column;gap:clamp(16px,2vw,26px)}

@@ -5,16 +5,16 @@ const PROJECTS = [
         title: { lao: "ອອກແບບໂປສເຕີ", en: "Poster Design" },
         description: { lao: "ອອກແບບສື່ປະຊາສຳພັນ", en: "Creative promotional poster design" },
         image: "assets/images/projects/project-01.jpg",
-        images: ["assets/images/projects/project-01.jpg", "assets/images/projects/project-02.svg"],
+        images: ["assets/images/projects/project-01.jpg"],
         year: "2026"
     },
     {
         id: 2,
-        category: "video",
-        title: { lao: "ວິດີໂອໂຄສະນາ", en: "Commercial Video" },
-        description: { lao: "ວິດີໂອສຳລັບສິນຄ້າ ແລະ ໂຊຊຽວມີເດຍ", en: "Product and social media commercial video" },
-        image: "assets/images/projects/project-02.svg",
-        images: ["assets/images/projects/project-02.svg"],
+        category: "design",
+        title: { lao: "ໂປສເຕີພິທີກຳທາງພຸດທະສາສະໜາ", en: "Buddhist Ceremony Poster" },
+        description: { lao: "ໂປສເຕີພິທີກຳທາງພຸດທະສາສະໜາ ທີ່ປະສົມປະສານຮູບພາບ ແລະ ສິລະປະລາວແບບດັ້ງເດີມ.", en: "A Buddhist ceremony poster combining photography with traditional Lao visual motifs." },
+        image: "assets/images/projects/project-02.jpg",
+        images: ["assets/images/projects/project-02.jpg"],
         year: "2026"
     },
     {
@@ -23,7 +23,7 @@ const PROJECTS = [
         title: { lao: "ເວັບໄຊທຸລະກິດ", en: "Business Website" },
         description: { lao: "ເວັບໄຊທຸລະກິດທີ່ທັນສະໄໝ ແລະ ໂຫຼດໄວ", en: "A modern, fast business website" },
         image: "assets/images/projects/project-03.jpg",
-        images: ["assets/images/projects/project-03.jpg", "assets/images/projects/project-04.svg"],
+        images: ["assets/images/projects/project-03.jpg"],
         year: "2025",
         tech: ["HTML", "CSS", "JavaScript"],
         url: ""
@@ -39,22 +39,20 @@ const PROJECTS = [
     },
     {
         id: 5,
-        category: "video",
-        title: { lao: "ມໍຊັນກຣາຟິກ", en: "Motion Graphics" },
-        description: { lao: "ແອນິເມຊັນກຣາຟິກສຳລັບໂຊຊຽວມີເດຍ", en: "Animated graphics for social media" },
-        image: "assets/images/projects/project-05.svg",
-        images: ["assets/images/projects/project-05.svg"],
-        year: "2025"
+        category: "design",
+        title: { lao: "ໂປສເຕີຮູບພຣະສົງ", en: "Monk Portrait Poster" },
+        description: { lao: "ອອກແບບໂປສເຕີຮູບພຣະສົງ ພ້ອມລວດລາຍປະດັບ ແລະ ຂໍ້ມູນກຳນົດການ.", en: "A commemorative monk portrait poster with ornate traditional details and event information." },
+        image: "assets/images/projects/project-05.jpg",
+        images: ["assets/images/projects/project-05.jpg"],
+        year: "2026"
     },
     {
         id: 6,
-        category: "web",
-        title: { lao: "ເວັບໄຊພອດໂຟລີໂອ", en: "Portfolio Website" },
-        description: { lao: "ເວັບໄຊສະແດງຜົນງານສ່ວນຕົວ", en: "A personal portfolio website" },
-        image: "assets/images/projects/project-06.svg",
-        images: ["assets/images/projects/project-06.svg"],
-        year: "2024",
-        tech: ["HTML", "CSS", "JavaScript", "React"],
-        url: ""
+        category: "design",
+        title: { lao: "ໂປສເຕີວັນເກີດ", en: "Birthday Poster Design" },
+        description: { lao: "ໂປສເຕີວັນເກີດ ພ້ອມການຈັດວາງຮູບພາບຫຼາຍຮູບ ແລະ ຂໍ້ຄວາມອວຍພອນ.", en: "A celebratory birthday poster featuring a photo collage and greeting." },
+        image: "assets/images/projects/project-06.jpg",
+        images: ["assets/images/projects/project-06.jpg"],
+        year: "2026"
     }
 ];
