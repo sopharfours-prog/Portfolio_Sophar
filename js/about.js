@@ -92,6 +92,9 @@ const About = {
         const cls = "reveal" + (instant ? " in" : "");
         const t = k => Lang.t(k);
         const iconFiles = {
+            photoshop: "photoshop.svg",
+            illustrator: "illustrator.svg",
+            canva: "canva.svg",
             html5: "html5.svg",
             css: "css.svg",
             javascript: "javascript.svg",

@@ -1,4 +1,4 @@
-const CACHE_NAME = "sophar-shell-v61";
+const CACHE_NAME = "sophar-shell-v62";
 const APP_FILES = [
     "./",
     "./index.html",
@@ -16,10 +16,10 @@ const APP_FILES = [
     "./js/config.js",
     "./js/safe-html.js",
     "./js/language.js",
-    "./js/about.js?v=61",
+    "./js/about.js?v=62",
     "./js/portfolio.js",
     "./js/main.js",
-    "./data/profile.js?v=61",
+    "./data/profile.js?v=62",
     "./data/projects.js",
     "./assets/logo/favicon.svg",
     "./assets/logo/sophar-signature.png",
@@ -27,6 +27,9 @@ const APP_FILES = [
     "./assets/logo/app-icon-512.png",
     "./assets/logo/apple-touch-icon.png",
     "./assets/icons/html5.svg",
+    "./assets/icons/photoshop.svg",
+    "./assets/icons/illustrator.svg",
+    "./assets/icons/canva.svg",
     "./assets/icons/css.svg",
     "./assets/icons/javascript.svg",
     "./assets/icons/nextdotjs.svg",
