@@ -153,9 +153,11 @@ const About = {
             '</div></div>';
         const skills = '<section class="blk" id="skills"><div class="wrap"><h2 class="t-sec">' + SafeHTML.escape(t("skillsT1")) + ' <span class="acc">' + SafeHTML.escape(t("skillsT2")) + '</span></h2><div class="skills-grid">' +
             '<div class="panel"><h3>' + SafeHTML.escape(t("techH")) + '</h3><ul class="tech">' + TECH_SKILLS.map(tech).join("") + '</ul></div>' +
+            '<div class="panel"><h3>' + SafeHTML.escape(t("designH")) + '</h3><ul class="tech">' + DESIGN_SKILLS.map(tech).join("") + '</ul></div>' +
             '<div class="panel"><h3>' + SafeHTML.escape(t("aiH")) + '</h3><ul class="tech">' + AI_SKILLS.map(tech).join("") + '</ul></div>' +
+            languages +
             '<div class="panel pro-panel"><h3>' + SafeHTML.escape(t("proH")) + '</h3><div class="rings">' + PRO_SKILLS.map(ring).join("") + '</div></div>' +
-            languages + '</div></div><div class="wrap"><div class="banner ' + cls + '">' + this.bannerL() + this.bannerR() + '</div></div></section>';
+            '</div></div><div class="wrap"><div class="banner ' + cls + '">' + this.bannerL() + this.bannerR() + '</div></div></section>';
         const educationPhoto = SafeHTML.asset(PROFILE.eduPhoto);
         if (!educationPhoto) console.warn("Education photo must be a same-origin URL.");
         const educationImage = educationPhoto
@@ -169,7 +171,7 @@ const About = {
         Main.observe();
     },
     init() {
-        if (typeof TECH_SKILLS === "undefined" || typeof AI_SKILLS === "undefined" || typeof LANGUAGE_SKILLS === "undefined" || !document.getElementById("sections")) return;
+        if (typeof TECH_SKILLS === "undefined" || typeof DESIGN_SKILLS === "undefined" || typeof AI_SKILLS === "undefined" || typeof LANGUAGE_SKILLS === "undefined" || !document.getElementById("sections")) return;
         this.render(false);
         document.addEventListener("langchange", () => this.render(true));
     }

@@ -113,7 +113,7 @@ html[lang=lo] .lang-symbol .flag-uk,html[lang=en] .lang-symbol .flag-lao{display
 .card p{line-height:1.9}
 .logo-c{width:90px;height:90px;border-radius:50%;border:3px solid var(--accb);background:var(--card);display:grid;place-items:center;overflow:hidden;box-shadow:0 8px 20px rgba(0,151,178,.22);color:var(--accent-text);font-weight:700;font-size:1.3rem}
 .logo-c img{width:100%;height:100%;object-fit:cover}
-.skills-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:1fr;gap:clamp(16px,2vw,28px);align-items:stretch}
+.skills-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-auto-rows:1fr;gap:clamp(16px,2vw,28px);align-items:stretch}
 .panel{background:var(--card);border:1px solid #cfe9ef;border-radius:28px;padding:clamp(18px,2vw,28px);box-shadow:var(--sh)}
 .pro-panel{grid-column:auto}
 .panel h3{text-align:center;font-size:clamp(16px,1.65vw,21px);color:var(--ink);margin-bottom:clamp(18px,2vw,26px)}
@@ -154,16 +154,18 @@ html[lang=lo] .lang-symbol .flag-uk,html[lang=en] .lang-symbol .flag-lao{display
 .language-progress{height:5px;overflow:hidden;border-radius:5px;background:var(--track)}
 .language-progress i{display:block;height:100%;border-radius:inherit;background:var(--acc)}
 @media (min-width:993px){
-.skills-grid .panel{display:flex;flex-direction:column;min-width:0}
+.skills-grid{gap:clamp(12px,1vw,18px)}
+.skills-grid .panel{display:flex;flex-direction:column;min-width:0;padding:clamp(14px,1vw,18px)}
 .skills-grid .tech{flex:1;justify-content:space-evenly}
 .skills-grid .tech li{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"ic nm pct" "bar bar bar";gap:8px 10px}
 .skills-grid .tech .ic{grid-area:ic}
-.skills-grid .tech .nm{grid-area:nm;min-width:0}
+.skills-grid .tech .nm{grid-area:nm;min-width:0;white-space:normal;font-size:clamp(12px,.85vw,14px);line-height:1.2}
 .skills-grid .tech .bar{grid-area:bar}
 .skills-grid .tech .pct{grid-area:pct}
 .skills-grid .rings{flex:1;align-content:space-evenly;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.5vw,20px) 8px}
 .skills-grid .ring{width:min(100%,76px)}
 .skills-grid .language-grid{flex:1;align-content:space-evenly}
+.skills-grid .pro-panel .ring-i p{font-size:clamp(10px,.75vw,12px)}
 }
 .ring-i.in .val{stroke-dashoffset:calc(276.46 * (1 - var(--v)))}
 .ring b{position:absolute;inset:0;display:grid;place-items:center;font-weight:500;color:var(--ink);font-size:1.05rem}

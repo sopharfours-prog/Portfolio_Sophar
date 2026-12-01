@@ -2,7 +2,7 @@
 @media (max-width:992px){
 .links{display:none}
 .burger{display:block}
-.skills-grid{grid-template-columns:repeat(4,minmax(230px,1fr));grid-auto-rows:1fr;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding-bottom:10px}
+.skills-grid{grid-template-columns:repeat(5,minmax(230px,1fr));grid-auto-rows:1fr;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding-bottom:10px}
 .skills-grid>*{scroll-snap-align:start}
 .services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .edu-grid{grid-template-columns:1fr}

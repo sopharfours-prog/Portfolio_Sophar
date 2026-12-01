@@ -116,9 +116,6 @@ const EDUCATION = [
 ];
 
 const TECH_SKILLS = [
-    { name: "Adobe Photoshop", level: 80, icon: "photoshop", color: "#001e36" },
-    { name: "Adobe Illustrator", level: 75, icon: "illustrator", color: "#330000" },
-    { name: "Canva", level: 70, icon: "canva", color: "#00c4cc" },
     { name: "HTML", level: 75, icon: "html5", color: "#e44d26" },
     { name: "CSS", level: 75, icon: "css", color: "#2965f1" },
     { name: "Java-script", level: 70, icon: "javascript", color: "#a4bf16" },
@@ -130,6 +127,12 @@ const TECH_SKILLS = [
     //{ name: "Python", level: 77, badge: "Py", color: "#3776ab" },
     { name: "Git", level: 75, icon: "git", color: "#f05032" },
     { name: "GitHub", level: 80, icon: "github", color: "#000000" }
+];
+
+const DESIGN_SKILLS = [
+    { name: "Adobe Photoshop", level: 80, icon: "photoshop", color: "#001e36" },
+    { name: "Adobe Illustrator", level: 75, icon: "illustrator", color: "#330000" },
+    { name: "Canva", level: 70, icon: "canva", color: "#00c4cc" }
 ];
 
 const AI_SKILLS = [
