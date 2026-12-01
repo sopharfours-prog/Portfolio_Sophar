@@ -100,6 +100,7 @@ const About = {
             typescript: "typescript.svg",
             php: "php.svg",
             git: "git.svg",
+            github: "github.svg",
             openai: "openai.svg",
             claude: "claude.svg",
             gemini: "sparkles.svg"

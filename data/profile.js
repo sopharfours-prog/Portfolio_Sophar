@@ -125,7 +125,8 @@ const TECH_SKILLS = [
     { name: "TypeScript", level: 65, icon: "typescript", color: "#3178c6" },
     { name: "PHP", level: 70, icon: "php", color: "#777bb3" },
     //{ name: "Python", level: 77, badge: "Py", color: "#3776ab" },
-    { name: "Git", level: 80, icon: "git", color: "#f05032" }
+    { name: "Git", level: 75, icon: "git", color: "#f05032" },
+    { name: "GitHub", level: 80, icon: "github", color: "#000000" }
 ];
 
 const AI_SKILLS = [
