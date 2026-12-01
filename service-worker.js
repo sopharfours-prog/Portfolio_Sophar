@@ -1,4 +1,4 @@
-const CACHE_NAME = "sophar-shell-v60";
+const CACHE_NAME = "sophar-shell-v61";
 const APP_FILES = [
     "./",
     "./index.html",
@@ -16,10 +16,10 @@ const APP_FILES = [
     "./js/config.js",
     "./js/safe-html.js",
     "./js/language.js",
-    "./js/about.js",
+    "./js/about.js?v=61",
     "./js/portfolio.js",
     "./js/main.js",
-    "./data/profile.js",
+    "./data/profile.js?v=61",
     "./data/projects.js",
     "./assets/logo/favicon.svg",
     "./assets/logo/sophar-signature.png",
